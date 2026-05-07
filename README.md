@@ -1,5 +1,5 @@
 
-# NavigationDrawerDemo 🗂️
+# NavigationDrawerDemo 
 
 Application Android démontrant l'utilisation d'un **Navigation Drawer** avec gestion dynamique de fragments.
 
@@ -10,11 +10,7 @@ Application Android démontrant l'utilisation d'un **Navigation Drawer** avec ge
 https://github.com/user-attachments/assets/cddf126a-0711-41a5-a435-45bdf7a68139
 
 
-## 📱 Aperçu
 
-| Fragment 1 (Rose) | Fragment 2 (Bleu) | Fragment List |
-|:-----------------:|:-----------------:|:-------------:|
-| Fond `#F8BBD0` | Fond `#3F51B5` | Liste 10 items |
 
 ---
 
